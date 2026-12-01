@@ -63,3 +63,9 @@ html {
     transition: none;
   }
 }
+/* let a longer tagline grow instead of overlapping the menu */
+#sidebar .site-subtitle {
+  height: auto;
+  min-height: 3rem;
+  margin-bottom: 1rem;
+}
